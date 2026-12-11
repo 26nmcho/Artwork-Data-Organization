@@ -1,14 +1,4 @@
-"""Collect painting metadata from the Met Collection API (no descriptions, no image downloads).
-
-Run from the project root:  python3 met/collect_met_data.py
-
-1. pages through v1.1/search (medium=Paintings, hasImages=true) to get every object ID
-2. fetches each object; keeps it unless primaryImage is empty
-3. assigns an era with the same return_era rule as Chicago/Cleveland (from objectBeginDate)
-4. writes data/met_harvested_data.json and data/met_skipped_artworks.json
-
-Progress is saved to data/met_progress.json, so an interrupted run picks up where it stopped.
-"""
+"""Collect Met painting metadata (no descriptions) into data/met_harvested_data.json."""
 
 import json
 import sys
@@ -20,19 +10,19 @@ import requests
 
 PROJECT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT))
-from statistics_report import ERA_ORDER, return_era  # same era rule for all three museums
+from statistics_report import ERA_ORDER, return_era
 
 API = "https://collectionapi.metmuseum.org/public/collection"
 SEARCH_URL = f"{API}/v1.1/search"
 OBJECT_URL = f"{API}/v1/objects"
-PAGE_SIZE = 500          # v1.1/search max
-SEARCH_RESULT_CAP = 10000  # v1.1/search returns no IDs past this offset
-DELAY = 0.1              # ~10 requests/second, well under the Met's 80/s
+PAGE_SIZE = 500
+SEARCH_RESULT_CAP = 10000  # Search stops returning IDs past this.
+DELAY = 0.1
 SAVE_EVERY = 50
-BLOCKED_WAITS = [30, 60, 120, 240]  # seconds to wait after a 403/429 (the Met throttling us)
-ERROR_WAITS = [1, 2, 4, 8]          # seconds to wait after other errors
-RETRY_PASSES = 3                    # passes over objects that still failed, after the main pass
-PASS_COOLDOWN = 300                 # seconds to wait before each retry pass
+BLOCKED_WAITS = [30, 60, 120, 240]  # Waits after a 403/429.
+ERROR_WAITS = [1, 2, 4, 8]
+RETRY_PASSES = 3
+PASS_COOLDOWN = 300
 
 OUTPUT_FILE = PROJECT / "data" / "met_harvested_data.json"
 SKIPPED_FILE = PROJECT / "data" / "met_skipped_artworks.json"
@@ -47,7 +37,7 @@ class FetchFailed(Exception):
 
 
 def get_json(url, params=None):
-    """Return the parsed JSON, None for a 404, or raise FetchFailed after all retries."""
+    """Return JSON, None on 404, or raise FetchFailed after retries."""
     attempt = 0
     while True:
         try:
@@ -91,13 +81,13 @@ def search_department(department_id, name):
 
 
 def collect_object_ids():
-    # one search per department: a single search stops returning IDs past offset 10,000
+    # One search per department to get past the 10,000 cap.
     departments = get_json(f"{API}/v1/departments")["departments"]
     ids = []
     for department in departments:
         ids.extend(search_department(department["departmentId"], department["displayName"]))
         time.sleep(DELAY)
-    ids = list(dict.fromkeys(ids))  # a painting can be listed under two departments
+    ids = list(dict.fromkeys(ids))
     print(f"search: {len(ids)} unique ids")
     return ids
 
@@ -135,14 +125,14 @@ def build_record(obj):
 
 
 def save(progress):
-    # write to a temp file and swap it in, so stopping mid-save can't corrupt the progress
+    # Write then swap so a stop can't corrupt progress.
     temp = PROGRESS_FILE.with_suffix(".tmp")
     temp.write_text(json.dumps(progress), encoding="utf-8")
     temp.replace(PROGRESS_FILE)
 
 
 def fetch_pass(progress, todo):
-    """Fetch every ID in todo; return the IDs that still failed (they stay out of 'done')."""
+    """Fetch each ID and return the ones that still failed."""
     failed = []
     for count, object_id in enumerate(todo, 1):
         try:
@@ -175,7 +165,7 @@ def main():
     if PROGRESS_FILE.exists():
         progress = json.loads(PROGRESS_FILE.read_text(encoding="utf-8"))
         if not progress.get("ids_by_department"):
-            # progress from the old single search (capped at 10,000): add the IDs it missed
+            # Add IDs the old capped search missed.
             known = set(progress["ids"])
             missing = [i for i in collect_object_ids() if i not in known]
             progress["ids"].extend(missing)

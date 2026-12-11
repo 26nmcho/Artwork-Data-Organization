@@ -2,3 +2,4 @@ cleveland_historical_api.json
 .DS_Store
 __pycache__/
 .env
+.venv/
