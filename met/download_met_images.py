@@ -9,7 +9,7 @@ from pathlib import Path
 import requests
 
 PROJECT = Path(__file__).resolve().parent.parent
-DATA_FILE = PROJECT / "data" / "met_harvested_data.json"
+DATA_FILE = PROJECT / "data" / "met_paintings_filtered.json"
 FOLDER = Path("/Users/noahshomefolder/Code/Data Projects/Museum Data/met_images")
 FAILED_FILE = FOLDER / "failed_downloads.json"
 SEED = 0

@@ -1,0 +1,168 @@
+{
+ "hits": 6,
+ "queries": 20,
+ "pool_size": 499,
+ "color_top_k": 10,
+ "pairs": [
+  {
+   "query_id": 13184,
+   "query_title": "The Red Bridge",
+   "match_id": 435966,
+   "match_title": "Boatman among the Reeds",
+   "clip_score": 0.7971267700195312,
+   "hit": false
+  },
+  {
+   "query_id": 196982,
+   "query_title": "Box with portraits of two sisters",
+   "match_id": 16777,
+   "match_title": "Madame Jerome Bonaparte (Elizabeth Patterson)",
+   "clip_score": 0.8099420070648193,
+   "hit": false
+  },
+  {
+   "query_id": 466624,
+   "query_title": "Manuscript Leaf with the Resurrection, from a Psalter",
+   "match_id": 437021,
+   "match_title": "Head of Christ",
+   "clip_score": 0.8047631978988647,
+   "hit": false
+  },
+  {
+   "query_id": 438462,
+   "query_title": "The Massacre of the Innocents",
+   "match_id": 743039,
+   "match_title": "The Banishment of Hagar",
+   "clip_score": 0.7898897528648376,
+   "hit": false
+  },
+  {
+   "query_id": 437826,
+   "query_title": "Venus and Adonis",
+   "match_id": 816515,
+   "match_title": "Allegory of Sacred and Profane Love",
+   "clip_score": 0.832259476184845,
+   "hit": true
+  },
+  {
+   "query_id": 11537,
+   "query_title": "Village on Lake Como: May 1, 1869 (verso, from sketchbook)",
+   "match_id": 11541,
+   "match_title": "Landscape with Ruins (recto, from sketchbook)",
+   "clip_score": 0.8990212678909302,
+   "hit": false
+  },
+  {
+   "query_id": 37932,
+   "query_title": "Symbols of the Chakravartin: Folio from a Digambara Manuscript, Possibly the Shalibhadra",
+   "match_id": 948753,
+   "match_title": "Maharana Raj Singh II receiving courtiers in the Chinese Picture Hall at Udaipur Palace",
+   "clip_score": 0.8101285099983215,
+   "hit": false
+  },
+  {
+   "query_id": 12907,
+   "query_title": "Henry Leighton",
+   "match_id": 11738,
+   "match_title": "Charles Frederick Mayer",
+   "clip_score": 0.8152743577957153,
+   "hit": true
+  },
+  {
+   "query_id": 74864,
+   "query_title": "Folio from a Buddhist Manuscript of Pancavimsatisahasrika Prajnaparamita",
+   "match_id": 74860,
+   "match_title": "Folio from a Buddhist Manuscript of Pancavimsatisahasrika Prajnaparamita",
+   "clip_score": 0.9527322053909302,
+   "hit": true
+  },
+  {
+   "query_id": 437793,
+   "query_title": "Allegorical Figure Representing Arithmetic",
+   "match_id": 437797,
+   "match_title": "Allegorical Figure Representing Geometry",
+   "clip_score": 0.9123140573501587,
+   "hit": true
+  },
+  {
+   "query_id": 57267,
+   "query_title": "Nio the Guardian",
+   "match_id": 49084,
+   "match_title": "Chinese Lion",
+   "clip_score": 0.863834023475647,
+   "hit": false
+  },
+  {
+   "query_id": 68452,
+   "query_title": "Fan",
+   "match_id": 68472,
+   "match_title": "Fan",
+   "clip_score": 0.9082978963851929,
+   "hit": false
+  },
+  {
+   "query_id": 436102,
+   "query_title": "Virgin and Child with Four Angels",
+   "match_id": 435659,
+   "match_title": "Madonna and Child with Angels",
+   "clip_score": 0.8808940052986145,
+   "hit": false
+  },
+  {
+   "query_id": 51487,
+   "query_title": "Copy of Tang Ming Huang Instructing the Prince",
+   "match_id": 644664,
+   "match_title": "Illustrated Legends of the Origins of the Kumano Shrines",
+   "clip_score": 0.85257488489151,
+   "hit": false
+  },
+  {
+   "query_id": 438126,
+   "query_title": "The Garter",
+   "match_id": 436323,
+   "match_title": "Marie Emilie Coignet de Courson (1716–1806) with a Dog",
+   "clip_score": 0.844070315361023,
+   "hit": false
+  },
+  {
+   "query_id": 20889,
+   "query_title": "Moving Day (in Little Old New York)",
+   "match_id": 12024,
+   "match_title": "The Custom House at Greenock, Scotland",
+   "clip_score": 0.7716562747955322,
+   "hit": true
+  },
+  {
+   "query_id": 11913,
+   "query_title": "Underneath Niagara Falls",
+   "match_id": 436023,
+   "match_title": "The Source of the Loue",
+   "clip_score": 0.8193178176879883,
+   "hit": false
+  },
+  {
+   "query_id": 74649,
+   "query_title": "Vishnu on Garuda Slaying a Demon",
+   "match_id": 74659,
+   "match_title": "Durga Confronts the Army of the Demon Chikshura: Scene from the Devi Mahatmya",
+   "clip_score": 0.8691732883453369,
+   "hit": true
+  },
+  {
+   "query_id": 10796,
+   "query_title": "River Scene",
+   "match_id": 10786,
+   "match_title": "The Beeches",
+   "clip_score": 0.8619186282157898,
+   "hit": false
+  },
+  {
+   "query_id": 670983,
+   "query_title": "Amusements in Kyoto in the Four Seasons",
+   "match_id": 49101,
+   "match_title": "In the Palace",
+   "clip_score": 0.8501392006874084,
+   "hit": false
+  }
+ ]
+}

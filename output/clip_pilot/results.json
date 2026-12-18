@@ -1,0 +1,168 @@
+{
+ "hits": 2,
+ "queries": 20,
+ "pool_size": 7944,
+ "color_top_k": 10,
+ "pairs": [
+  {
+   "query_id": 13077,
+   "query_title": "Clarissa Storrs",
+   "match_id": 17514,
+   "match_title": "Mrs. James Bleecker (Sarah Bache)",
+   "clip_score": 0.9408716559410095,
+   "hit": false
+  },
+  {
+   "query_id": 435863,
+   "query_title": "Saint Catherine Disputing and Two Donors",
+   "match_id": 458964,
+   "match_title": "Madonna and Child Enthroned with Two Donors",
+   "clip_score": 0.9228113889694214,
+   "hit": false
+  },
+  {
+   "query_id": 466773,
+   "query_title": "Manuscript Leaf with King David in an Initial I, from a Psalter",
+   "match_id": 466792,
+   "match_title": "Bifolium with Initial C, from an Antiphonary",
+   "clip_score": 0.9527716636657715,
+   "hit": false
+  },
+  {
+   "query_id": 441353,
+   "query_title": "Three Figures in an Interior (Un Envoi de Serbie)",
+   "match_id": 441354,
+   "match_title": "Odalisque",
+   "clip_score": 0.873116135597229,
+   "hit": false
+  },
+  {
+   "query_id": 437862,
+   "query_title": "Pietà",
+   "match_id": 441965,
+   "match_title": "Dead Christ Supported by Angels",
+   "clip_score": 0.8761857748031616,
+   "hit": false
+  },
+  {
+   "query_id": 11301,
+   "query_title": "The American Star (George Washington)",
+   "match_id": 12965,
+   "match_title": "Pater Patriae",
+   "clip_score": 0.8598030209541321,
+   "hit": false
+  },
+  {
+   "query_id": 38054,
+   "query_title": "Thangka with Buddha Seated on Lotus Pedestal",
+   "match_id": 37826,
+   "match_title": "Thanka with Buddha",
+   "clip_score": 0.9785848259925842,
+   "hit": true
+  },
+  {
+   "query_id": 12800,
+   "query_title": "The Belated Party on Mansfield Mountain",
+   "match_id": 436061,
+   "match_title": "Landscape with the Flight into Egypt",
+   "clip_score": 0.8652780055999756,
+   "hit": false
+  },
+  {
+   "query_id": 75085,
+   "query_title": "Leaf from a Kalpa Sutra (Jain Book of Rituals)",
+   "match_id": 75092,
+   "match_title": "Leaf from a Kalpa Sutra (Jain Book of Rituals)",
+   "clip_score": 0.9741309881210327,
+   "hit": false
+  },
+  {
+   "query_id": 437838,
+   "query_title": "Woman in the Garden of Monsieur Forest",
+   "match_id": 435875,
+   "match_title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+   "clip_score": 0.8557172417640686,
+   "hit": false
+  },
+  {
+   "query_id": 57344,
+   "query_title": "White Poppies on Gold Ground",
+   "match_id": 72585,
+   "match_title": "Flowers and Grasses of the Four Seasons",
+   "clip_score": 0.9273623824119568,
+   "hit": true
+  },
+  {
+   "query_id": 74715,
+   "query_title": "Sketch Page of Facial Studies, likely Maharao Kishor Singh",
+   "match_id": 74651,
+   "match_title": "Building the Bridge to Lanka",
+   "clip_score": 0.821044385433197,
+   "hit": false
+  },
+  {
+   "query_id": 436690,
+   "query_title": "Portrait of a Woman; (reverse, now covered by relining canvas) Study of a Child's Head",
+   "match_id": 436688,
+   "match_title": "Mrs. Thomas Pechell (Charlotte Clavering, died 1841)",
+   "clip_score": 0.9161613583564758,
+   "hit": false
+  },
+  {
+   "query_id": 51644,
+   "query_title": "Miniature Landscape",
+   "match_id": 40454,
+   "match_title": "Beneficent Rain",
+   "clip_score": 0.8943543434143066,
+   "hit": false
+  },
+  {
+   "query_id": 438551,
+   "query_title": "On the Beach, Sunset",
+   "match_id": 437987,
+   "match_title": "On the Beach, Dieppe",
+   "clip_score": 0.8862869739532471,
+   "hit": false
+  },
+  {
+   "query_id": 36028,
+   "query_title": "Children Playing",
+   "match_id": 45697,
+   "match_title": "Chinese Children at Play",
+   "clip_score": 0.8023766279220581,
+   "hit": false
+  },
+  {
+   "query_id": 11980,
+   "query_title": "The Smugglers' Cove",
+   "match_id": 435570,
+   "match_title": "A Ship in a Stormy Sea",
+   "clip_score": 0.880305290222168,
+   "hit": false
+  },
+  {
+   "query_id": 75023,
+   "query_title": "Page from a Dispersed Kalpa Sutra (Jain Book of Rituals)",
+   "match_id": 75049,
+   "match_title": "Page from a Dispersed Kalpa Sutra (Jain Book of Rituals)",
+   "clip_score": 0.983386218547821,
+   "hit": false
+  },
+  {
+   "query_id": 10604,
+   "query_title": "Self Portrait",
+   "match_id": 12633,
+   "match_title": "George Henry Loring",
+   "clip_score": 0.8779329061508179,
+   "hit": false
+  },
+  {
+   "query_id": 671006,
+   "query_title": "Eguchi no Kimi",
+   "match_id": 51708,
+   "match_title": "Washing the Sacred Elephant",
+   "clip_score": 0.8818281292915344,
+   "hit": false
+  }
+ ]
+}

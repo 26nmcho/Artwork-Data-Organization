@@ -1,0 +1,134 @@
+{
+ "seed": 11,
+ "pool_size": 7944,
+ "min_saturation": 20,
+ "skipped_no_color": [
+  437045
+ ],
+ "filters": [
+  "original",
+  "grayscale"
+ ],
+ "items": [
+  {
+   "item_id": "74900_original",
+   "pair_id": 74900,
+   "group": "original",
+   "title": "Folio from a Manuscript of the Ashtasahasrika Prajnaparamita (Perfection of Wisdom)",
+   "artist": "India (Bihar or West Bengal)",
+   "date": "12th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/74900_original.jpg"
+  },
+  {
+   "item_id": "74900_grayscale",
+   "pair_id": 74900,
+   "group": "grayscale",
+   "title": "Folio from a Manuscript of the Ashtasahasrika Prajnaparamita (Perfection of Wisdom)",
+   "artist": "India (Bihar or West Bengal)",
+   "date": "12th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/74900_grayscale.jpg"
+  },
+  {
+   "item_id": "438816_original",
+   "pair_id": 438816,
+   "group": "original",
+   "title": "The Forest in Winter at Sunset",
+   "artist": "Théodore Rousseau (Artist)",
+   "date": "ca. 1846–67",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/438816_original.jpg"
+  },
+  {
+   "item_id": "438816_grayscale",
+   "pair_id": 438816,
+   "group": "grayscale",
+   "title": "The Forest in Winter at Sunset",
+   "artist": "Théodore Rousseau (Artist)",
+   "date": "ca. 1846–67",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/438816_grayscale.jpg"
+  },
+  {
+   "item_id": "74710_original",
+   "pair_id": 74710,
+   "group": "original",
+   "title": "Interior of the Taj Mahal Mausoleum",
+   "artist": "India (Delhi or Agra)",
+   "date": "early 19th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/74710_original.jpg"
+  },
+  {
+   "item_id": "74710_grayscale",
+   "pair_id": 74710,
+   "group": "grayscale",
+   "title": "Interior of the Taj Mahal Mausoleum",
+   "artist": "India (Delhi or Agra)",
+   "date": "early 19th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/74710_grayscale.jpg"
+  },
+  {
+   "item_id": "854002_original",
+   "pair_id": 854002,
+   "group": "original",
+   "title": "Odes of the State of Bin: The Seventh Month",
+   "artist": "Fei Qinghu (Fei Zhaoyang) (Artist)",
+   "date": "late 18th–early 19th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/854002_original.jpg"
+  },
+  {
+   "item_id": "854002_grayscale",
+   "pair_id": 854002,
+   "group": "grayscale",
+   "title": "Odes of the State of Bin: The Seventh Month",
+   "artist": "Fei Qinghu (Fei Zhaoyang) (Artist)",
+   "date": "late 18th–early 19th century",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/854002_grayscale.jpg"
+  },
+  {
+   "item_id": "54627_original",
+   "pair_id": 54627,
+   "group": "original",
+   "title": "Crow on a Rock",
+   "artist": "Kawanabe Kyōsai 河鍋暁斎 (Artist)",
+   "date": "ca. 1887",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/54627_original.jpg"
+  },
+  {
+   "item_id": "54627_grayscale",
+   "pair_id": 54627,
+   "group": "grayscale",
+   "title": "Crow on a Rock",
+   "artist": "Kawanabe Kyōsai 河鍋暁斎 (Artist)",
+   "date": "ca. 1887",
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/54627_grayscale.jpg"
+  },
+  {
+   "item_id": "437204_original",
+   "pair_id": 437204,
+   "group": "original",
+   "title": "Charles V (1500–1558), Holy Roman Emperor",
+   "artist": "Netherlandish Painter (Artist)",
+   "date": null,
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/437204_original.jpg"
+  },
+  {
+   "item_id": "437204_grayscale",
+   "pair_id": 437204,
+   "group": "grayscale",
+   "title": "Charles V (1500–1558), Holy Roman Emperor",
+   "artist": "Netherlandish Painter (Artist)",
+   "date": null,
+   "source": "met",
+   "image": "/Users/noahshomefolder/Code/Data Projects/Museum Data/experiment_images/filters/437204_grayscale.jpg"
+  }
+ ]
+}
